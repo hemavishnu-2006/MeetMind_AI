@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block body %}
+<div class="bar"><select id="fstatus"><option value="">All statuses</option><option>Pending</option><option>In Progress</option><option>Done</option></select><select id="fowner" class="people"><option value="">All owners</option></select></div>
+<div class="scroll"><table><thead><tr><th>Task</th><th>Owner</th><th>From meeting</th><th>Due</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Add a commitment</h2><form id="add" class="bar"><input name="task" placeholder="Task" required><select name="owner_id" class="people"></select><select name="meeting_id" class="meetings"></select><input type="date" name="due" required><select name="depends_on" id="deps"><option value="">No dependency</option></select><button>Add commitment</button></form>
+<dialog id="move"><form method="dialog" id="moveform"><h2>Move deadline</h2><input type="date" name="due" required><input name="reason" placeholder="Reason for the change" required><div class="bar"><button>Save new date</button><button type="button" id="cancel">Cancel</button></div></form></dialog>
+{% endblock %}

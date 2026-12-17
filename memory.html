@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block body %}
+<form id="ask" class="bar"><input name="question" placeholder="Why did the payment API move?" required><button>Ask MeetMind</button></form>
+<pre id="answer" hidden></pre>
+<form id="upload" class="bar"><input type="file" name="file" accept=".pdf,.docx,.txt" required><select name="meeting_id" class="meetings"></select><button>Upload document</button></form>
+<div id="docs"></div>
+<input id="search" placeholder="Search meetings, decisions, commitments and documents"><div id="results"></div>
+{% endblock %}

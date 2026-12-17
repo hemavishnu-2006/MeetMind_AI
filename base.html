@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{pages[page]}} | MeetMind AI</title><link rel="stylesheet" href="/static/style.css"></head>
+<body data-page="{{page}}">
+<nav><b>MeetMind AI</b><span>ShopSphere platform</span>
+{% for k,v in pages.items() %}<a href="/{{'' if k=='dashboard' else k}}" class="{{'on' if k==page}}">{{v}}</a>{% endfor %}
+<em>{{'AI connected' if ai_on else 'Demo mode'}}</em></nav>
+<main><h1>{{pages[page]}}</h1><p id="msg" role="status"></p>{% block body %}{% endblock %}</main>
+<script src="/static/app.js"></script></body></html>
